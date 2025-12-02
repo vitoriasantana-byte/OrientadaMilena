@@ -1,0 +1,15 @@
+D:\Vitória Santana DDS01\orientada\orientada\bin\Debug\net8.0\orientada.exe
+D:\Vitória Santana DDS01\orientada\orientada\bin\Debug\net8.0\orientada.deps.json
+D:\Vitória Santana DDS01\orientada\orientada\bin\Debug\net8.0\orientada.runtimeconfig.json
+D:\Vitória Santana DDS01\orientada\orientada\bin\Debug\net8.0\orientada.dll
+D:\Vitória Santana DDS01\orientada\orientada\bin\Debug\net8.0\orientada.pdb
+D:\Vitória Santana DDS01\orientada\orientada\obj\Debug\net8.0\orientada.GeneratedMSBuildEditorConfig.editorconfig
+D:\Vitória Santana DDS01\orientada\orientada\obj\Debug\net8.0\orientada.AssemblyInfoInputs.cache
+D:\Vitória Santana DDS01\orientada\orientada\obj\Debug\net8.0\orientada.AssemblyInfo.cs
+D:\Vitória Santana DDS01\orientada\orientada\obj\Debug\net8.0\orientada.csproj.CoreCompileInputs.cache
+D:\Vitória Santana DDS01\orientada\orientada\obj\Debug\net8.0\orientada.sourcelink.json
+D:\Vitória Santana DDS01\orientada\orientada\obj\Debug\net8.0\orientada.dll
+D:\Vitória Santana DDS01\orientada\orientada\obj\Debug\net8.0\refint\orientada.dll
+D:\Vitória Santana DDS01\orientada\orientada\obj\Debug\net8.0\orientada.pdb
+D:\Vitória Santana DDS01\orientada\orientada\obj\Debug\net8.0\orientada.genruntimeconfig.cache
+D:\Vitória Santana DDS01\orientada\orientada\obj\Debug\net8.0\ref\orientada.dll
